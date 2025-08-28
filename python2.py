@@ -1,0 +1,1 @@
+print("My major is CIT")
